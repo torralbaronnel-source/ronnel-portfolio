@@ -244,7 +244,8 @@ a:hover {
   left: 50%;
   width: 900px;
   height: 700px;
-  transform: translateX(-50%);
+  transform: translateX(calc(-50% + var(--px, 0) * 26px)) translateY(calc(var(--py, 0) * 18px));
+  transition: transform 0.25s ease-out;
   background:
     radial-gradient(circle at 35% 45%, rgba(94, 234, 212, 0.16), transparent 55%),
     radial-gradient(circle at 65% 40%, rgba(96, 165, 250, 0.14), transparent 55%);
@@ -340,7 +341,7 @@ a:hover {
 }
 
 .btn:hover {
-  transform: translateY(-2px);
+  transform: translate3d(var(--tx, 0px), calc(var(--ty, 0px) - 2px), 0);
 }
 
 .btn-primary {
@@ -524,19 +525,41 @@ a:hover {
 }
 
 .project-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   border: 1px solid var(--border-soft);
   border-radius: var(--radius);
   background: var(--surface);
   overflow: hidden;
-  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--lift, 0px));
+  transition: transform 0.18s ease-out, border-color 0.28s ease, box-shadow 0.28s ease;
+  will-change: transform;
 }
 
 .project-card:hover {
-  transform: translateY(-6px);
+  --lift: -6px;
   border-color: var(--border);
   box-shadow: var(--shadow);
+}
+
+.project-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(94, 234, 212, 0.1),
+    transparent 55%
+  );
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.project-card:hover::after {
+  opacity: 1;
 }
 
 .project-visual {
@@ -1195,6 +1218,141 @@ a:hover {
 .js .reveal.is-visible {
   opacity: 1;
   transform: none;
+}
+
+/* ---------- Motion & interaction ---------- */
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+.btn,
+.nav-menu .nav-cta {
+  transform: translate3d(var(--tx, 0px), var(--ty, 0px), 0);
+}
+
+.title-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.04em;
+}
+
+.title-line > span {
+  display: inline-block;
+  transform: translateY(110%);
+  animation: line-up 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.title-line:nth-child(2) > span {
+  animation-delay: 0.14s;
+}
+
+@keyframes line-up {
+  to {
+    transform: translateY(0);
+  }
+}
+
+.marquee {
+  overflow: hidden;
+  padding: 18px 0;
+  border-block: 1px solid var(--border-soft);
+  background: var(--bg-soft);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 38s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding-right: 18px;
+  white-space: nowrap;
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.marquee-group i {
+  color: var(--accent);
+  font-style: normal;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.nav-menu a.is-active {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 70;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.cursor-dot,
+.cursor-ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-dot {
+  width: 5px;
+  height: 5px;
+  background: var(--accent);
+}
+
+.cursor-ring {
+  width: 30px;
+  height: 30px;
+  border: 1px solid rgba(94, 234, 212, 0.55);
+  transition: width 0.2s ease, height 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.cursor.is-hover .cursor-ring {
+  width: 46px;
+  height: 46px;
+  border-color: var(--accent);
+  background: rgba(94, 234, 212, 0.08);
+}
+
+@media (pointer: fine) {
+  .has-cursor,
+  .has-cursor a,
+  .has-cursor button {
+    cursor: none;
+  }
 }
 
 /* ---------- Responsive ---------- */

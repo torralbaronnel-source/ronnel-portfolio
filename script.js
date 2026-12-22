@@ -255,3 +255,146 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
     else pause();
   });
 })();
+
+// Motion & interaction layer
+(() => {
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const fine = window.matchMedia("(pointer: fine)");
+  const motionOK = () => !reduced.matches;
+
+  // Scroll progress bar
+  const progress = document.querySelector("#scroll-progress");
+  if (progress) {
+    let ticking = false;
+    const update = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? Math.min(window.scrollY / max, 1) : 0;
+      progress.style.transform = `scaleX(${ratio})`;
+      ticking = false;
+    };
+    update();
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(update);
+      },
+      { passive: true }
+    );
+    window.addEventListener("resize", update);
+  }
+
+  // Active nav link
+  const navLinks = Array.from(document.querySelectorAll(".nav-menu a[href^='#']")).filter(
+    (a) => !a.classList.contains("nav-cta")
+  );
+  if (navLinks.length && "IntersectionObserver" in window) {
+    const byId = new Map(navLinks.map((a) => [a.getAttribute("href").slice(1), a]));
+    const navObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach((a) => a.classList.remove("is-active"));
+          const link = byId.get(entry.target.id);
+          if (link) link.classList.add("is-active");
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px", threshold: 0 }
+    );
+    byId.forEach((_, id) => {
+      const section = document.getElementById(id);
+      if (section) navObserver.observe(section);
+    });
+  }
+
+  // Hero pointer parallax
+  const hero = document.querySelector(".hero");
+  if (hero && fine.matches && motionOK()) {
+    hero.addEventListener(
+      "pointermove",
+      (event) => {
+        const r = hero.getBoundingClientRect();
+        hero.style.setProperty("--px", ((event.clientX - r.left) / r.width - 0.5).toFixed(3));
+        hero.style.setProperty("--py", ((event.clientY - r.top) / r.height - 0.5).toFixed(3));
+      },
+      { passive: true }
+    );
+    hero.addEventListener("pointerleave", () => {
+      hero.style.setProperty("--px", 0);
+      hero.style.setProperty("--py", 0);
+    });
+  }
+
+  // Magnetic buttons
+  if (fine.matches && motionOK()) {
+    document.querySelectorAll(".btn, .nav-cta").forEach((el) => {
+      el.addEventListener(
+        "pointermove",
+        (event) => {
+          const r = el.getBoundingClientRect();
+          const x = ((event.clientX - r.left) / r.width - 0.5) * 12;
+          const y = ((event.clientY - r.top) / r.height - 0.5) * 10;
+          el.style.setProperty("--tx", `${x.toFixed(1)}px`);
+          el.style.setProperty("--ty", `${y.toFixed(1)}px`);
+        },
+        { passive: true }
+      );
+      el.addEventListener("pointerleave", () => {
+        el.style.setProperty("--tx", "0px");
+        el.style.setProperty("--ty", "0px");
+      });
+    });
+  }
+
+  // 3D tilt + spotlight on project cards
+  document.querySelectorAll(".project-card").forEach((card) => {
+    card.addEventListener(
+      "pointermove",
+      (event) => {
+        const r = card.getBoundingClientRect();
+        const px = (event.clientX - r.left) / r.width;
+        const py = (event.clientY - r.top) / r.height;
+        card.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+        card.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+        if (!motionOK() || !fine.matches) return;
+        card.style.setProperty("--ry", `${((px - 0.5) * 7).toFixed(2)}deg`);
+        card.style.setProperty("--rx", `${((0.5 - py) * 5).toFixed(2)}deg`);
+      },
+      { passive: true }
+    );
+    card.addEventListener("pointerleave", () => {
+      card.style.setProperty("--rx", "0deg");
+      card.style.setProperty("--ry", "0deg");
+    });
+  });
+
+  // Custom cursor (fine pointers only)
+  const cursor = document.querySelector("#cursor");
+  if (cursor && fine.matches && motionOK()) {
+    document.documentElement.classList.add("has-cursor");
+    let targetX = window.innerWidth / 2;
+    let targetY = window.innerHeight / 2;
+    let x = targetX;
+    let y = targetY;
+    window.addEventListener(
+      "pointermove",
+      (event) => {
+        targetX = event.clientX;
+        targetY = event.clientY;
+      },
+      { passive: true }
+    );
+    const loop = () => {
+      x += (targetX - x) * 0.2;
+      y += (targetY - y) * 0.2;
+      cursor.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0)`;
+      requestAnimationFrame(loop);
+    };
+    requestAnimationFrame(loop);
+    document.querySelectorAll("a, button").forEach((el) => {
+      el.addEventListener("pointerenter", () => cursor.classList.add("is-hover"));
+      el.addEventListener("pointerleave", () => cursor.classList.remove("is-hover"));
+    });
+  }
+})();

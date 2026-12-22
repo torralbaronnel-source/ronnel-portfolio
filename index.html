@@ -18,6 +18,11 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor-ring"></span>
+    <span class="cursor-dot"></span>
+  </div>
 
   <header class="site-header" id="top">
     <nav class="nav container" aria-label="Primary">
@@ -50,8 +55,9 @@
           <img class="eyebrow-avatar" src="assets/portrait.jpg" alt="" width="24" height="24" />
           Web Developer · Quezon City, Philippines
         </p>
-        <h1 class="hero-title reveal">
-          Ronnel Quistadio<br /><span class="gradient-text">Torralba</span>
+        <h1 class="hero-title">
+          <span class="title-line"><span>Ronnel Quistadio</span></span>
+          <span class="title-line"><span class="gradient-text">Torralba</span></span>
         </h1>
         <p class="hero-lead reveal">
           I build civic-tech tools that make local government more transparent
@@ -82,6 +88,17 @@
         </dl>
       </div>
     </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-group">
+          TypeScript <i>•</i> React <i>•</i> TanStack Start <i>•</i> Hono <i>•</i> Cloudflare <i>•</i> Turso <i>•</i> Drizzle ORM <i>•</i> WorkOS <i>•</i> Zod <i>•</i> Sentry <i>•</i> Tailwind CSS <i>•</i> Vitest <i>•</i>
+        </span>
+        <span class="marquee-group">
+          TypeScript <i>•</i> React <i>•</i> TanStack Start <i>•</i> Hono <i>•</i> Cloudflare <i>•</i> Turso <i>•</i> Drizzle ORM <i>•</i> WorkOS <i>•</i> Zod <i>•</i> Sentry <i>•</i> Tailwind CSS <i>•</i> Vitest <i>•</i>
+        </span>
+      </div>
+    </div>
 
     <!-- About -->
     <section class="section" id="about">
@@ -125,8 +142,8 @@
           <p class="section-sub">Public-facing tools built around open government data.</p>
         </div>
 
-        <div class="project-grid project-grid--two">
-          <article class="project-card reveal">
+        <div class="project-grid project-grid--two reveal">
+          <article class="project-card">
             <div class="project-visual visual-ucc" aria-hidden="true">
               <span class="wheel-motif"></span>
               <img class="project-logo project-logo--bare" src="assets/logos/ucc.png" alt="" loading="lazy" />
@@ -153,7 +170,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article class="project-card">
             <div class="project-visual visual-qc" aria-hidden="true">
               <span class="logo-tile"><img src="assets/logos/betterquezoncity.svg" alt="" loading="lazy" /></span>
               <span class="project-tag-float">Transparency portal</span>
@@ -178,7 +195,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article class="project-card">
             <div class="project-visual visual-budget" aria-hidden="true">
               <span class="project-glyph">₱</span>
               <span class="project-tag-float">FY2027 budget</span>
@@ -203,7 +220,7 @@
             </div>
           </article>
 
-          <article class="project-card reveal">
+          <article class="project-card">
             <div class="project-visual visual-lgu" aria-hidden="true">
               <span class="logo-tile"><img src="assets/logos/bettergov.png" alt="" loading="lazy" /></span>
               <span class="project-tag-float">Directory</span>
