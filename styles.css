@@ -1102,6 +1102,90 @@ a:hover {
   }
 }
 
+/* ---------- Case studies ---------- */
+
+.page-hero-back {
+  position: relative;
+  margin: 22px 0 0;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+}
+
+.page-hero-back a {
+  color: var(--muted);
+}
+
+.page-hero-back a:hover {
+  color: var(--accent);
+}
+
+.case-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 52px;
+  align-items: start;
+}
+
+.case-media {
+  position: sticky;
+  top: 108px;
+  min-width: 0;
+}
+
+.case-body {
+  min-width: 0;
+}
+
+.case-body h2 {
+  margin: 30px 0 10px;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.case-body h2:first-of-type {
+  margin-top: 18px;
+}
+
+.case-body p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
+.case-body .feature-inside {
+  margin-bottom: 0;
+}
+
+.case-body .chip-list {
+  margin-bottom: 0;
+}
+
+.case-body .project-links {
+  padding-top: 0;
+  border-top: none;
+}
+
+.feature h3 a {
+  color: inherit;
+}
+
+.feature h3 a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 900px) {
+  .case-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .case-media {
+    position: static;
+  }
+}
+
 /* ---------- App index ---------- */
 
 .app-groups {
@@ -1897,6 +1981,43 @@ a:hover {
 }
 
 /* ---------- Reduced motion ---------- */
+
+/* ---------- Updates ---------- */
+
+.update-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border-soft);
+}
+
+.update-list li {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.update-list time {
+  padding-top: 3px;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.update-list p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+@media (max-width: 600px) {
+  .update-list li {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
 
 /* ---------- Legal pages ---------- */
 

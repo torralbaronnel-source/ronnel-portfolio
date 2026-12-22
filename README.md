@@ -26,6 +26,10 @@ about.html        About, background and tech stack
 work.html         Featured project case studies and app index
 faq.html          FAQ with category filters
 contact.html      Contact details and links
+ucc-spin-and-win.html            Case study: UCC Spin &amp; Win
+better-quezon-city.html          Case study: Better Quezon City
+quezon-city-budget-portal.html   Case study: Quezon City Budget Portal
+better-lgu-directory.html        Case study: Better LGU Directory
 styles.css        All styles
 script.js         Shader, slideshows, FAQ filters and motion layer
 404.html          Custom GitHub Pages 404

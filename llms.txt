@@ -10,6 +10,13 @@
 - [FAQ](https://torralbaronnel-source.github.io/ronnel-portfolio/faq.html): Background, stack, availability and project questions.
 - [Contact](https://torralbaronnel-source.github.io/ronnel-portfolio/contact.html): Email, mobile, GitHub and Facebook.
 
+## Case studies
+
+- [UCC Spin & Win](https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html)
+- [Better Quezon City](https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html)
+- [Quezon City Budget Portal](https://torralbaronnel-source.github.io/ronnel-portfolio/quezon-city-budget-portal.html)
+- [Better LGU Directory](https://torralbaronnel-source.github.io/ronnel-portfolio/better-lgu-directory.html)
+
 ## Featured projects
 
 - [UCC Spin & Win](https://ucc-coffeerewardszone.club/): Mobile-first promo microsite for UCC Coffee Philippines with spin and scratch games, guaranteed rewards, server-side prize inventory, and a staff dashboard.
