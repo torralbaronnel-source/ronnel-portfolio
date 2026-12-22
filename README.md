@@ -25,6 +25,8 @@ index.html        Single-page portfolio
 styles.css        All styles
 script.js         Shader, slideshows, FAQ filters and motion layer
 404.html          Custom GitHub Pages 404
+privacy.html      Privacy policy
+terms.html        Terms of use
 assets/           Portrait, project logos, screenshots and OG image
 robots.txt        Crawler rules + sitemap
 sitemap.xml       Sitemap with image entries
