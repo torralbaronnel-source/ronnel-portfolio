@@ -27,6 +27,18 @@
   <meta name="twitter:title" content="Ronnel Quistadio Torralba | Web Developer &amp; Civic Tech" />
   <meta name="twitter:description" content="Civic-tech web developer in Quezon City, Philippines - building open-data portals and full-stack platforms with TypeScript, React, Hono and Cloudflare." />
   <meta name="twitter:image" content="https://torralbaronnel-source.github.io/ronnel-portfolio/assets/og-image.jpg" />
+
+  <meta name="application-name" content="Ronnel Quistadio Torralba" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="geo.region" content="PH-00" />
+  <meta name="geo.placename" content="Quezon City, Metro Manila, Philippines" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:secure_url" content="https://torralbaronnel-source.github.io/ronnel-portfolio/assets/og-image.jpg" />
+  <meta property="profile:first_name" content="Ronnel" />
+  <meta property="profile:last_name" content="Torralba" />
+  <meta property="profile:username" content="torralbaronnel-source" />
+  <link rel="me" href="https://github.com/torralbaronnel-source" />
+  <link rel="me" href="https://www.facebook.com/ronnelqt" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -51,15 +63,26 @@
           "name": "Bachelor of Accountancy",
           "credentialCategory": "degree"
         },
+        "hasOccupation": {
+          "@type": "Occupation",
+          "name": "Web Developer",
+          "occupationLocation": {
+            "@type": "City",
+            "name": "Quezon City",
+            "address": {
+              "@type": "PostalAddress",
+              "addressRegion": "Metro Manila",
+              "addressCountry": "PH"
+            }
+          },
+          "skills": "TypeScript, React, TanStack Start, Hono, Cloudflare Workers, Turso, Drizzle ORM, WorkOS"
+        },
         "description": "Web developer in Quezon City, Philippines, with a background in accountancy and customer service, building civic-tech tools for local government transparency.",
         "url": "https://torralbaronnel-source.github.io/ronnel-portfolio/",
-        "image": "https://torralbaronnel-source.github.io/ronnel-portfolio/assets/portrait.jpg",
+        "image": { "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#portrait" },
         "email": "mailto:torralbaronnel@gmail.com",
         "telephone": "+63-976-293-1773",
-        "worksFor": {
-          "@type": "Organization",
-          "name": "NextLevel Boost PH"
-        },
+        "worksFor": { "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#nextlevel" },
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Quezon City",
@@ -90,13 +113,87 @@
         "inLanguage": "en"
       },
       {
+        "@type": "Organization",
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#nextlevel",
+        "name": "NextLevel Boost PH",
+        "description": "Social media marketing and growth services."
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#portrait",
+        "url": "https://torralbaronnel-source.github.io/ronnel-portfolio/assets/portrait.jpg",
+        "width": 460,
+        "height": 460,
+        "caption": "Portrait of Ronnel Quistadio Torralba"
+      },
+      {
+        "@type": "ImageObject",
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#og-image",
+        "url": "https://torralbaronnel-source.github.io/ronnel-portfolio/assets/og-image.jpg",
+        "width": 1200,
+        "height": 630,
+        "caption": "RQT monogram - Ronnel Quistadio Torralba, Web Developer, Civic Tech and Open Data"
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#projects",
+        "name": "Featured projects",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "WebApplication",
+              "name": "UCC Spin & Win",
+              "url": "https://ucc-coffeerewardszone.club/",
+              "description": "Mobile-first promo microsite for UCC Coffee Philippines with spin and scratch games, guaranteed rewards and server-side prize inventory.",
+              "applicationCategory": "WebApplication"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "WebApplication",
+              "name": "Better Quezon City",
+              "url": "https://better-quezon-city.lovable.app/",
+              "description": "Community transparency portal for Quezon City: services, barangays, officials, budget, statistics and news.",
+              "applicationCategory": "GovernmentApplication"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "WebApplication",
+              "name": "Quezon City Budget Portal",
+              "url": "https://budget.betterquezoncity.org/",
+              "description": "FY 2027 budget transparency with NEP vs. House Bill 10858 comparison and enacted budgets from 2020-2026.",
+              "applicationCategory": "GovernmentApplication"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "WebApplication",
+              "name": "Better LGU Directory",
+              "url": "http://lgu.bettergov.ph/",
+              "description": "Community-maintained directory of digital transparency portals across Philippine local government units.",
+              "applicationCategory": "GovernmentApplication"
+            }
+          }
+        ]
+      },
+      {
         "@type": "ProfilePage",
         "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#webpage",
         "url": "https://torralbaronnel-source.github.io/ronnel-portfolio/",
-        "name": "Ronnel Quistadio Torralba | Web Developer",
+        "name": "Ronnel Quistadio Torralba | Web Developer & Civic Tech",
         "isPartOf": { "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#website" },
         "about": { "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#person" },
         "mainEntity": { "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#person" },
+        "primaryImageOfPage": { "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#og-image" },
         "inLanguage": "en"
       },
       {
