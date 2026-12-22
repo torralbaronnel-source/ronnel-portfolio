@@ -1214,11 +1214,17 @@ a:hover {
   color: var(--muted);
   border-bottom: 1px solid var(--border);
   padding-bottom: 2px;
+  white-space: nowrap;
 }
 
 .contact-direct a:hover {
   color: var(--accent);
   border-color: var(--accent);
+}
+
+.contact-sep {
+  margin: 0 6px;
+  color: var(--muted-2);
 }
 
 .contact-loc .icon {

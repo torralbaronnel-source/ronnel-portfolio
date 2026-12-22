@@ -22,4 +22,5 @@ TypeScript, JavaScript, React, Vite, TanStack Start, Tailwind CSS, Radix UI, Hon
 - GitHub: [torralbaronnel-source](https://github.com/torralbaronnel-source)
 - Facebook: [ronnelqt](https://www.facebook.com/ronnelqt)
 - Email: torralbaronnel@gmail.com
+- Mobile: +63 976 293 1773
 - Location: Quezon City, Philippines
