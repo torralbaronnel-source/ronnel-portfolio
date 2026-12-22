@@ -705,16 +705,6 @@
           </div>
         </div>
 
-        <div class="architecture reveal">
-          <h3>How I usually architect a full-stack client platform</h3>
-          <ol class="arch-list">
-            <li><strong>API</strong> — Hono, a lightweight TypeScript web framework, deployed on Cloudflare Workers / Pages.</li>
-            <li><strong>Database</strong> — Turso (distributed SQLite) through Drizzle ORM, or Supabase (Postgres) depending on the project.</li>
-            <li><strong>Auth</strong> — WorkOS for authentication and enterprise SSO.</li>
-            <li><strong>Validation</strong> — Zod schemas shared end-to-end between client and API, so invalid data is caught early.</li>
-            <li><strong>Observability</strong> — Sentry for error and performance monitoring across the frontend and API.</li>
-          </ol>
-        </div>
       </div>
     </section>
 
