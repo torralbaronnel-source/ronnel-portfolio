@@ -439,23 +439,33 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
 
     let index = 0;
     let timer = 0;
-    let paused = false;
+    let hovering = false;
+    let focused = false;
     let inView = true;
 
     const show = (target) => {
       index = (target + frames.length) % frames.length;
       frames.forEach((frame, i) => frame.classList.toggle("is-active", i === index));
-      dots.forEach((dot, i) => dot.classList.toggle("is-active", i === index));
+      dots.forEach((dot, i) => {
+        const active = i === index;
+        dot.classList.toggle("is-active", active);
+        dot.setAttribute("aria-pressed", String(active));
+      });
     };
 
     const start = () => {
-      if (reduced || paused || !inView || timer) return;
+      if (reduced || hovering || focused || !inView || timer) return;
       timer = window.setInterval(() => show(index + 1), DELAY);
     };
 
     const stop = () => {
       window.clearInterval(timer);
       timer = 0;
+    };
+
+    const syncPause = () => {
+      if (hovering || focused) stop();
+      else start();
     };
 
     const go = (target) => {
@@ -469,27 +479,30 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
     dots.forEach((dot, i) => dot.addEventListener("click", () => go(i)));
 
     media.addEventListener("pointerenter", () => {
-      paused = true;
-      stop();
+      hovering = true;
+      syncPause();
     });
     media.addEventListener("pointerleave", () => {
-      paused = false;
-      start();
+      hovering = false;
+      syncPause();
     });
     media.addEventListener("focusin", () => {
-      paused = true;
-      stop();
+      focused = true;
+      syncPause();
     });
-    media.addEventListener("focusout", () => {
-      paused = false;
-      start();
+    media.addEventListener("focusout", (event) => {
+      if (event.relatedTarget && media.contains(event.relatedTarget)) return;
+      focused = false;
+      syncPause();
     });
+
+    show(0);
 
     if ("IntersectionObserver" in window) {
       new IntersectionObserver(
         ([entry]) => {
           inView = entry.isIntersecting;
-          if (inView && !paused) start();
+          if (inView) syncPause();
           else stop();
         },
         { threshold: 0.2 }
