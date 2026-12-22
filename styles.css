@@ -1074,10 +1074,44 @@ a:hover {
 }
 
 .stack-card {
+  position: relative;
   padding: 28px;
   border: 1px solid var(--border-soft);
   border-radius: var(--radius);
   background: var(--surface);
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stack-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: var(--card-accent, var(--accent));
+  opacity: 0.85;
+}
+
+.stack-card:nth-child(1) {
+  --card-accent: var(--accent);
+}
+
+.stack-card:nth-child(2) {
+  --card-accent: var(--accent-2);
+}
+
+.stack-card:nth-child(3) {
+  --card-accent: #a78bfa;
+}
+
+.stack-card:nth-child(4) {
+  --card-accent: #fbbf24;
+}
+
+.stack-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border);
+  box-shadow: var(--shadow);
 }
 
 .stack-card h3 {
