@@ -539,6 +539,27 @@ a:hover {
   line-height: 1.4;
 }
 
+.about-note {
+  clear: both;
+  margin: 24px 0 0;
+  padding: 16px 18px;
+  border-left: 2px solid var(--accent);
+  border-radius: 0 12px 12px 0;
+  background: rgba(94, 234, 212, 0.05);
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.about-note-label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .about-body p:last-child {
   margin-bottom: 0;
 }
