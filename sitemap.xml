@@ -14,4 +14,40 @@
       <image:title>Portrait of Ronnel Quistadio Torralba</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/about.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/work.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://torralbaronnel-source.github.io/ronnel-portfolio/assets/shots/ucc.jpg</image:loc>
+      <image:title>UCC Spin &amp; Win landing page</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://torralbaronnel-source.github.io/ronnel-portfolio/assets/shots/bqc.jpg</image:loc>
+      <image:title>Better Quezon City transparency portal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://torralbaronnel-source.github.io/ronnel-portfolio/assets/shots/qc-budget.jpg</image:loc>
+      <image:title>Quezon City Budget Portal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://torralbaronnel-source.github.io/ronnel-portfolio/assets/shots/lgu.jpg</image:loc>
+      <image:title>Better LGU Directory</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/faq.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/contact.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

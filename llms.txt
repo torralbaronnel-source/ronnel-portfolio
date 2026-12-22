@@ -5,6 +5,10 @@
 ## Portfolio
 
 - [Ronnel Quistadio Torralba](https://torralbaronnel-source.github.io/ronnel-portfolio/): Web developer portfolio - featured projects, full app index, tech stack and contact.
+- [About](https://torralbaronnel-source.github.io/ronnel-portfolio/about.html): Background, education, motivation and tech stack.
+- [Work](https://torralbaronnel-source.github.io/ronnel-portfolio/work.html): Featured project case studies and the full app index.
+- [FAQ](https://torralbaronnel-source.github.io/ronnel-portfolio/faq.html): Background, stack, availability and project questions.
+- [Contact](https://torralbaronnel-source.github.io/ronnel-portfolio/contact.html): Email, mobile, GitHub and Facebook.
 
 ## Featured projects
 

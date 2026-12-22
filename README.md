@@ -21,7 +21,11 @@ Plain HTML, CSS and vanilla JavaScript. No build step, no dependencies, no frame
 ## Structure
 
 ```
-index.html        Single-page portfolio
+index.html        Home - hero, intro, selected work and contact CTA
+about.html        About, background and tech stack
+work.html         Featured project case studies and app index
+faq.html          FAQ with category filters
+contact.html      Contact details and links
 styles.css        All styles
 script.js         Shader, slideshows, FAQ filters and motion layer
 404.html          Custom GitHub Pages 404
