@@ -20,6 +20,7 @@ TypeScript, JavaScript, React, Vite, TanStack Start, Tailwind CSS, Radix UI, Hon
 ## FAQ
 
 - What does Ronnel do? He is a web developer in Quezon City, Philippines, building civic-tech platforms, transparency portals and full-stack web apps.
+- What is his background? He holds a Bachelor of Accountancy and worked 1.5 years in customer service at Teleperformance (live chat and social media management) before moving into web development in March 2026.
 - What tech does he use? TypeScript, React, TanStack Start, Tailwind CSS, Hono, Cloudflare Workers, Turso, Drizzle ORM, Supabase, WorkOS, Zod and Sentry.
 - Is he available for work? He is open to civic-tech collaborations, open-data projects and web platform work; contact him at torralbaronnel@gmail.com or +63 976 293 1773.
 - Where is he based? Quezon City, Philippines (UTC+8), and open to remote collaboration.

@@ -504,6 +504,41 @@ a:hover {
   font-weight: 500;
 }
 
+.about-facts {
+  clear: both;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin: 26px 0 0;
+  padding: 0;
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  background: var(--border-soft);
+  overflow: hidden;
+}
+
+.about-facts div {
+  padding: 16px 18px;
+  background: var(--bg-soft);
+}
+
+.about-facts dt {
+  margin-bottom: 4px;
+  color: var(--muted-2);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.about-facts dd {
+  margin: 0;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
 .about-body p:last-child {
   margin-bottom: 0;
 }
@@ -1553,6 +1588,10 @@ a:hover {
 
   .brand-mid {
     display: none;
+  }
+
+  .about-facts {
+    grid-template-columns: 1fr;
   }
 
   .btn {
