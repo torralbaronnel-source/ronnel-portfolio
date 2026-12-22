@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Na-Audit favicon</title>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#173B7A"/>
+      <stop offset="1" stop-color="#071F50"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD84A"/>
+      <stop offset="1" stop-color="#E8A900"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Compact circular seal -->
+  <circle cx="32" cy="32" r="30" fill="#FFFFFF"/>
+  <circle cx="32" cy="32" r="29" fill="none" stroke="url(#navy)" stroke-width="3"/>
+
+  <!-- Philippine-inspired sun -->
+  <g fill="url(#gold)">
+    <path d="M32 5.5 34.2 12.2 32 10.8 29.8 12.2Z"/>
+    <path d="M19.5 9.2 24.5 14.4 21.8 14.1Z"/>
+    <path d="M44.5 9.2 42.2 14.1 39.5 14.4Z"/>
+    <circle cx="32" cy="17" r="5.2"/>
+  </g>
+
+  <!-- Magnifying-glass mascot handle -->
+  <path d="M43.8 43.8 54.2 54.2" fill="none" stroke="#071F50" stroke-width="8" stroke-linecap="round"/>
+  <path d="M43.8 43.8 54.2 54.2" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Lens -->
+  <circle cx="29.5" cy="31" r="18.2" fill="url(#navy)" stroke="#071F50" stroke-width="1.5"/>
+  <circle cx="29.5" cy="31" r="15.3" fill="#F8FBFF" stroke="#A9C0E0" stroke-width="1.4"/>
+
+  <!-- Friendly face -->
+  <ellipse cx="24.2" cy="28.5" rx="2.1" ry="3.1" fill="#071F50"/>
+  <path d="M32.1 28.3q3.3-2.2 5.5.2" fill="none" stroke="#071F50" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M24.5 36.2q5.2 5.2 10.3 0" fill="none" stroke="#071F50" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M27.4 38.1q2.7 1.4 5.2-.1" fill="none" stroke="#E94B50" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Small gold check mark -->
+  <circle cx="48.5" cy="17.5" r="6.2" fill="url(#gold)" stroke="#FFFFFF" stroke-width="1.4"/>
+  <path d="m45.5 17.5 2 2 4-4.4" fill="none" stroke="#071F50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

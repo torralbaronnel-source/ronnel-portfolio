@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Play Ups Music">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b3fbf"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <circle cx="28" cy="26" r="10" fill="#ffc531" opacity="0.95"/>
+  <circle cx="104" cy="100" r="13" fill="#ff6b7a" opacity="0.95"/>
+  <path d="M82 22v52" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+  <path d="M82 22c8 4 16 5 23 2v21c-7 3-15 2-23-2" fill="#ffc531"/>
+  <ellipse cx="64" cy="82" rx="17" ry="12" fill="#fff" transform="rotate(-18 64 82)"/>
+  <ellipse cx="96" cy="76" rx="17" ry="12" fill="#fff" transform="rotate(-18 96 76)"/>
+  <path d="M64 74V38" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+</svg>
