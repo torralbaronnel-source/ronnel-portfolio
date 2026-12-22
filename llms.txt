@@ -1,0 +1,25 @@
+# Ronnel Quistadio Torralba
+
+> Web developer in Quezon City, Philippines, building civic-tech tools that make local government transparent and easier to use.
+
+## Portfolio
+
+- [Ronnel Quistadio Torralba](https://torralbaronnel-source.github.io/ronnel-portfolio/): Web developer portfolio - featured projects, full app index, tech stack and contact.
+
+## Featured projects
+
+- [UCC Spin & Win](https://ucc-coffeerewardszone.club/): Mobile-first promo microsite for UCC Coffee Philippines with spin and scratch games, guaranteed rewards, server-side prize inventory, and a staff dashboard.
+- [Better Quezon City](https://better-quezon-city.lovable.app/): Community transparency portal for Quezon City - city services, barangays, officials, budget, statistics and news from official sources and the BetterGov.ph Budget API.
+- [Quezon City Budget Portal](https://budget.betterquezoncity.org/): FY 2027 budget transparency - NEP vs. House Bill 10858 project comparison, source pages for each figure, and enacted budgets from 2020-2026.
+- [Better LGU Directory](https://lgu.bettergov.ph/): Community-maintained directory of digital transparency portals across Philippine local government units.
+
+## Stack
+
+TypeScript, JavaScript, React, Vite, TanStack Start, Tailwind CSS, Radix UI, Hono, Cloudflare Workers, Turso, Drizzle ORM, Supabase, WorkOS, Zod, Sentry, Vitest.
+
+## Contact
+
+- GitHub: [torralbaronnel-source](https://github.com/torralbaronnel-source)
+- Facebook: [ronnelqt](https://www.facebook.com/ronnelqt)
+- Email: torralbaronnel@gmail.com
+- Location: Quezon City, Philippines

@@ -1,0 +1,18 @@
+# https://torralbaronnel-source.github.io/ronnel-portfolio/robots.txt
+User-agent: *
+Allow: /
+
+# AI crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://torralbaronnel-source.github.io/ronnel-portfolio/sitemap.xml

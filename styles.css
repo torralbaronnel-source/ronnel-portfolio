@@ -1204,6 +1204,23 @@ a:hover {
   font-size: 14px;
 }
 
+.contact-direct {
+  margin: 0 0 12px;
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+.contact-direct a {
+  color: var(--muted);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 2px;
+}
+
+.contact-direct a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 .contact-loc .icon {
   width: 15px;
   height: 15px;

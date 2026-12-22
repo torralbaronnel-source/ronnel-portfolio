@@ -1,0 +1,17 @@
+{
+  "name": "Ronnel Quistadio Torralba",
+  "short_name": "RQT",
+  "description": "Web developer portfolio of Ronnel Quistadio Torralba, building civic-tech tools for transparent local government.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0e13",
+  "theme_color": "#0a0e13",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
