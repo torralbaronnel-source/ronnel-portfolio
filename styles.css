@@ -674,56 +674,47 @@ a:hover {
   background: var(--bg);
 }
 
-.browser-shot::after {
-  content: "";
+.shot-frame {
   position: absolute;
-  left: 0;
-  bottom: 0;
-  z-index: 1;
-  width: 100%;
-  height: 2px;
-  background: linear-gradient(90deg, var(--accent), var(--accent-2));
-  transform: scaleX(0);
-  transform-origin: 0 50%;
-  opacity: 0.85;
-  pointer-events: none;
-}
-
-.browser:hover .browser-shot::after {
-  animation: preview-progress 5s linear forwards;
-}
-
-@keyframes preview-progress {
-  to {
-    transform: scaleX(1);
-  }
-}
-
-.browser-shot img {
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top center;
-  transform-origin: top center;
-  transition: transform 5s cubic-bezier(0.25, 0.5, 0.2, 1);
+  opacity: 0;
 }
 
-.browser:hover .browser-shot img {
-  transform: scale(1.07) translateY(-1.5%);
+.shot-frame:first-child {
+  opacity: 1;
 }
 
-@media (hover: none) and (prefers-reduced-motion: no-preference) {
-  .browser-shot img {
-    animation: preview-drift 10s ease-in-out infinite alternate;
+.shot-frame:nth-child(2) {
+  animation: shot-b 12s ease-in-out infinite;
+}
+
+.shot-frame:nth-child(3) {
+  animation: shot-c 12s ease-in-out infinite;
+}
+
+@keyframes shot-b {
+  0%, 25% { opacity: 0; }
+  31%, 58% { opacity: 1; }
+  64%, 100% { opacity: 0; }
+}
+
+@keyframes shot-c {
+  0%, 58% { opacity: 0; }
+  64%, 91% { opacity: 1; }
+  97%, 100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shot-frame {
+    animation: none !important;
   }
 
-  @keyframes preview-drift {
-    from {
-      transform: scale(1.02);
-    }
-    to {
-      transform: scale(1.07) translateY(-1.2%);
-    }
+  .shot-frame:not(:first-child) {
+    opacity: 0;
   }
 }
 
