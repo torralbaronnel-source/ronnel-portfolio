@@ -1186,11 +1186,51 @@ a:hover {
 }
 
 .faq-list {
-  border-top: 1px solid var(--border-soft);
+  min-width: 0;
+}
+
+.faq-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 7px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.filter-btn:hover {
+  color: var(--text);
+  border-color: var(--muted-2);
+}
+
+.filter-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
 }
 
 .faq-item {
   border-bottom: 1px solid var(--border-soft);
+}
+
+.faq-item:first-of-type {
+  border-top: 1px solid var(--border-soft);
+}
+
+.faq-item[hidden] {
+  display: none;
 }
 
 .faq-item summary {

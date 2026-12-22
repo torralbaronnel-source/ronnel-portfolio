@@ -473,3 +473,28 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
     }
   });
 })();
+
+// FAQ category filter
+(() => {
+  const section = document.querySelector("#faq");
+  if (!section) return;
+  const buttons = Array.from(section.querySelectorAll(".filter-btn"));
+  const items = Array.from(section.querySelectorAll(".faq-item"));
+  if (!buttons.length || !items.length) return;
+
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const filter = button.dataset.filter || "all";
+      buttons.forEach((other) => {
+        const active = other === button;
+        other.classList.toggle("is-active", active);
+        other.setAttribute("aria-pressed", String(active));
+      });
+      items.forEach((item) => {
+        const matches = filter === "all" || item.dataset.category === filter;
+        item.hidden = !matches;
+        if (!matches) item.open = false;
+      });
+    });
+  });
+})();

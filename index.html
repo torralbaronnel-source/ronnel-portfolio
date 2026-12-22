@@ -979,74 +979,81 @@
           <p class="section-sub">About my work, stack and the projects on this page.</p>
         </div>
 
-        <div class="faq-list reveal">
-          <details class="faq-item">
+        <div class="faq-list reveal" id="faq-list">
+          <div class="faq-filter" role="group" aria-label="Filter questions">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="background" aria-pressed="false">Background</button>
+            <button class="filter-btn" type="button" data-filter="work" aria-pressed="false">Work</button>
+            <button class="filter-btn" type="button" data-filter="projects" aria-pressed="false">Projects</button>
+            <button class="filter-btn" type="button" data-filter="contact" aria-pressed="false">Contact</button>
+          </div>
+          <details class="faq-item" data-category="work">
             <summary>What does Ronnel Quistadio Torralba do?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>Ronnel is a web developer based in Quezon City, Philippines. He builds civic-tech platforms, transparency portals and full-stack web apps for local government, businesses and communities.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="background">
             <summary>What is his educational background?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>He holds a Bachelor of Accountancy.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="background">
             <summary>What did he do before web development?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>He worked in customer service at Teleperformance for a year and a half, specializing in live chat and social media management. That experience with customer support and technical issues led him into web development in March 2026.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="work">
             <summary>What is civic tech, and what has he built in it?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>Civic tech is software that helps people understand and use public services and government data. His civic-tech work includes Better Quezon City, the Quezon City Budget Portal and the Better LGU Directory.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="work">
             <summary>Why does he build civic tech?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>He is frustrated with corruption in the Philippines. In November 2026 he became more proactive in civil society, hoping that being involved will make a real difference - and civic technology and open data are how he contributes.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="work">
             <summary>What technologies does he use?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>TypeScript and JavaScript, with React, Vite, TanStack Start and Tailwind CSS on the frontend, and Hono, Cloudflare Workers, Turso, Drizzle ORM, Supabase, WorkOS, Zod and Sentry on the backend and infrastructure.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="work">
             <summary>Where is he based, and can he work remotely?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>He is based in Quezon City, Philippines (UTC+8). He is open to remote collaboration with teams in the Philippines and abroad.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="work">
             <summary>Is he available for freelance or full-time work?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>He is open to civic-tech collaborations, open-data projects and web platform work. The fastest way to reach him is email at <a href="mailto:torralbaronnel@gmail.com">torralbaronnel@gmail.com</a> or mobile at <a href="tel:+639762931773">+63 976 293 1773</a>.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="projects">
             <summary>What is UCC Spin &amp; Win?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>A mobile-first promotional microsite for UCC Coffee Philippines where customers spin or scratch for a guaranteed reward. Prize selection and inventory are handled server-side, with a staff dashboard for claims and campaign settings.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="projects">
             <summary>What is Better Quezon City?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>A community transparency portal for Quezon City, with city services, a barangay and officials directory, budget data, statistics and news. It is built on official QC sources and the BetterGov.ph Budget API.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="projects">
             <summary>What is the Quezon City Budget Portal?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>A budget transparency site for Quezon City's FY 2027 projects. It compares the National Expenditure Program with House Bill 10858, links every figure to its source page, and includes enacted budgets from 2020 to 2026.</p>
             </div>
           </details>
-          <details class="faq-item">
+          <details class="faq-item" data-category="contact">
             <summary>How can I contact him?<span class="faq-icon" aria-hidden="true">+</span></summary>
             <div class="faq-answer">
               <p>Email <a href="mailto:torralbaronnel@gmail.com">torralbaronnel@gmail.com</a>, call or text <a href="tel:+639762931773">+63 976 293 1773</a>, or reach him on GitHub (@torralbaronnel-source) and Facebook (ronnelqt).</p>
