@@ -385,93 +385,6 @@ a:hover {
   overflow: hidden;
 }
 
-.terminal {
-  max-width: 540px;
-  margin: 0 0 56px;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: rgba(10, 15, 21, 0.86);
-  box-shadow: 0 24px 60px -34px rgba(0, 0, 0, 0.9);
-  overflow: hidden;
-  font-family: var(--font-mono);
-  font-size: 13px;
-}
-
-.terminal-bar {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 14px;
-  border-bottom: 1px solid var(--border-soft);
-  background: var(--surface);
-}
-
-.terminal-dots {
-  display: flex;
-  gap: 6px;
-}
-
-.terminal-dots i {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: #ff5f57;
-}
-
-.terminal-dots i:nth-child(2) {
-  background: #febc2e;
-}
-
-.terminal-dots i:nth-child(3) {
-  background: #28c840;
-}
-
-.terminal-title {
-  color: var(--muted-2);
-  font-size: 11.5px;
-}
-
-.terminal-body {
-  padding: 16px 18px 18px;
-  line-height: 1.85;
-}
-
-.terminal-body p {
-  margin: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.t-prompt {
-  color: var(--accent);
-}
-
-.t-out {
-  padding-left: 16px;
-  color: var(--muted);
-}
-
-.t-ok {
-  color: var(--accent);
-}
-
-.t-caret {
-  display: inline-block;
-  width: 7px;
-  height: 14px;
-  margin-left: 5px;
-  vertical-align: -2px;
-  background: var(--accent);
-  animation: blink 1.1s steps(1) infinite;
-}
-
-@keyframes blink {
-  50% {
-    opacity: 0;
-  }
-}
-
 .stat {
   padding: 22px 26px;
   background: var(--bg-soft);
@@ -1343,11 +1256,10 @@ a:hover {
   padding-right: 18px;
   white-space: nowrap;
   color: var(--muted);
-  font-family: var(--font-display);
-  font-size: 13.5px;
+  font-family: var(--font-mono);
+  font-size: 13px;
   font-weight: 500;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
 }
 
 .marquee-group i {
@@ -1476,15 +1388,6 @@ a:hover {
 
   .hero-actions {
     margin-bottom: 48px;
-  }
-
-  .terminal {
-    margin-bottom: 40px;
-    font-size: 12px;
-  }
-
-  .terminal-body p {
-    white-space: normal;
   }
 
   .hero-stats {
