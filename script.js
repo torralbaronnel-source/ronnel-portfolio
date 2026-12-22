@@ -398,3 +398,78 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
     });
   }
 })();
+
+// Featured screenshot slideshows
+(() => {
+  const DELAY = 3000;
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  document.querySelectorAll(".feature-media").forEach((media) => {
+    const frames = Array.from(media.querySelectorAll(".shot-frame"));
+    if (frames.length < 2) return;
+    const dots = Array.from(media.querySelectorAll(".shot-dot"));
+    const prev = media.querySelector(".shot-prev");
+    const next = media.querySelector(".shot-next");
+
+    let index = 0;
+    let timer = 0;
+    let paused = false;
+    let inView = true;
+
+    const show = (target) => {
+      index = (target + frames.length) % frames.length;
+      frames.forEach((frame, i) => frame.classList.toggle("is-active", i === index));
+      dots.forEach((dot, i) => dot.classList.toggle("is-active", i === index));
+    };
+
+    const start = () => {
+      if (reduced || paused || !inView || timer) return;
+      timer = window.setInterval(() => show(index + 1), DELAY);
+    };
+
+    const stop = () => {
+      window.clearInterval(timer);
+      timer = 0;
+    };
+
+    const go = (target) => {
+      show(target);
+      stop();
+      start();
+    };
+
+    if (prev) prev.addEventListener("click", () => go(index - 1));
+    if (next) next.addEventListener("click", () => go(index + 1));
+    dots.forEach((dot, i) => dot.addEventListener("click", () => go(i)));
+
+    media.addEventListener("pointerenter", () => {
+      paused = true;
+      stop();
+    });
+    media.addEventListener("pointerleave", () => {
+      paused = false;
+      start();
+    });
+    media.addEventListener("focusin", () => {
+      paused = true;
+      stop();
+    });
+    media.addEventListener("focusout", () => {
+      paused = false;
+      start();
+    });
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(
+        ([entry]) => {
+          inView = entry.isIntersecting;
+          if (inView && !paused) start();
+          else stop();
+        },
+        { threshold: 0.2 }
+      ).observe(media);
+    } else {
+      start();
+    }
+  });
+})();
