@@ -3,6 +3,7 @@
    ============================================================ */
 
 :root {
+  color-scheme: dark;
   --bg: #0a0e13;
   --bg-soft: #0f151c;
   --surface: #121a23;
@@ -22,6 +23,31 @@
   --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
   --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
+  --header-bg: rgba(10, 14, 19, 0.72);
+  --header-bg-scrolled: rgba(10, 14, 19, 0.88);
+  --header-bg-solid: rgba(10, 14, 19, 0.98);
+  --grid-line: rgba(255, 255, 255, 0.028);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f7fa;
+  --bg-soft: #eef2f6;
+  --surface: #ffffff;
+  --surface-2: #f1f5f9;
+  --border: #d6dee8;
+  --border-soft: #e5ebf2;
+  --text: #0d1720;
+  --muted: #536373;
+  --muted-2: #78879a;
+  --accent: #0a7f74;
+  --accent-2: #2563eb;
+  --accent-ink: #ffffff;
+  --shadow: 0 24px 60px -30px rgba(15, 35, 55, 0.3);
+  --header-bg: rgba(245, 247, 250, 0.78);
+  --header-bg-scrolled: rgba(245, 247, 250, 0.92);
+  --header-bg-solid: rgba(245, 247, 250, 0.98);
+  --grid-line: rgba(13, 23, 32, 0.05);
 }
 
 *,
@@ -98,7 +124,7 @@ a:hover {
   position: fixed;
   inset: 0 0 auto 0;
   z-index: 50;
-  background: rgba(10, 14, 19, 0.72);
+  background: var(--header-bg);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom: 1px solid transparent;
@@ -107,7 +133,7 @@ a:hover {
 
 .site-header.is-scrolled {
   border-bottom-color: var(--border-soft);
-  background: rgba(10, 14, 19, 0.88);
+  background: var(--header-bg-scrolled);
 }
 
 .nav {
@@ -183,6 +209,38 @@ a:hover {
   background: var(--surface);
 }
 
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.theme-toggle:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.theme-toggle svg {
+  width: 16px;
+  height: 16px;
+}
+
+[data-theme="light"] .icon-sun {
+  display: none;
+}
+
+[data-theme="dark"] .icon-moon {
+  display: none;
+}
+
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -238,6 +296,10 @@ a:hover {
   -webkit-mask-image: linear-gradient(to bottom, black 0%, black 55%, transparent 100%);
 }
 
+[data-theme="light"] .hero-shader {
+  opacity: 0.45;
+}
+
 .hero-glow {
   position: absolute;
   top: -220px;
@@ -257,8 +319,8 @@ a:hover {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 64px 64px;
   mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, black 30%, transparent 75%);
   -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, black 30%, transparent 75%);
@@ -278,7 +340,7 @@ a:hover {
   padding: 6px 14px 6px 7px;
   border: 1px solid var(--border);
   border-radius: 999px;
-  background: rgba(18, 26, 35, 0.7);
+  background: var(--surface);
   color: var(--muted);
   font-family: var(--font-mono);
   font-size: 12px;
@@ -1004,6 +1066,7 @@ a:hover {
   width: 44px;
   height: 44px;
   padding: 8px;
+  border: 1px solid var(--border-soft);
   border-radius: 12px;
   background: #fff;
   overflow: hidden;
@@ -1595,7 +1658,7 @@ a:hover {
     align-items: stretch;
     gap: 4px;
     padding: 14px 18px 20px;
-    background: rgba(10, 14, 19, 0.98);
+    background: var(--header-bg-solid);
     border-bottom: 1px solid var(--border-soft);
     backdrop-filter: blur(14px);
     opacity: 0;

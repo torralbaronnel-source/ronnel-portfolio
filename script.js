@@ -93,6 +93,9 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
     precision mediump float;
     uniform vec2 u_res;
     uniform float u_time;
+    uniform vec3 u_bg;
+    uniform vec3 u_c1;
+    uniform vec3 u_c2;
 
     float hash(vec2 p) {
       return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453123);
@@ -129,11 +132,7 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
       float n2 = fbm(p * 2.4 + vec2(-t * 0.45, t * 0.35) + n1);
       float glow = smoothstep(0.38, 0.92, n2);
 
-      vec3 teal = vec3(0.369, 0.918, 0.831);
-      vec3 blue = vec3(0.376, 0.647, 0.980);
-      vec3 bg = vec3(0.039, 0.055, 0.075);
-
-      vec3 col = mix(bg, mix(teal, blue, uv.x), glow * 0.65);
+      vec3 col = mix(u_bg, mix(u_c1, u_c2, uv.x), glow * 0.65);
       col *= 1.0 - 0.28 * length(uv - 0.5);
       gl_FragColor = vec4(col, 1.0);
     }
@@ -179,7 +178,34 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
 
   const uRes = gl.getUniformLocation(program, "u_res");
   const uTime = gl.getUniformLocation(program, "u_time");
+  const uBg = gl.getUniformLocation(program, "u_bg");
+  const uC1 = gl.getUniformLocation(program, "u_c1");
+  const uC2 = gl.getUniformLocation(program, "u_c2");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const toRgb = (value) => {
+    const hex = value.trim().replace("#", "");
+    const pairs =
+      hex.length === 3
+        ? [hex[0] + hex[0], hex[1] + hex[1], hex[2] + hex[2]]
+        : [hex.slice(0, 2), hex.slice(2, 4), hex.slice(4, 6)];
+    if (pairs.length !== 3 || pairs.some((p) => p.length !== 2)) return null;
+    return pairs.map((p) => parseInt(p, 16) / 255);
+  };
+
+  const syncColors = () => {
+    const styles = getComputedStyle(document.documentElement);
+    const bg = toRgb(styles.getPropertyValue("--bg"));
+    const c1 = toRgb(styles.getPropertyValue("--accent"));
+    const c2 = toRgb(styles.getPropertyValue("--accent-2"));
+    if (!bg || !c1 || !c2) return;
+    gl.uniform3fv(uBg, bg);
+    gl.uniform3fv(uC1, c1);
+    gl.uniform3fv(uC2, c2);
+  };
+
+  syncColors();
+  window.addEventListener("themechange", syncColors);
 
   const resize = () => {
     const rect = canvas.getBoundingClientRect();
@@ -496,5 +522,32 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
         if (!matches) item.open = false;
       });
     });
+  });
+})();
+
+// Theme toggle
+(() => {
+  const root = document.documentElement;
+  const toggle = document.querySelector(".theme-toggle");
+  if (!toggle) return;
+  const meta = document.querySelector('meta[name="theme-color"]');
+
+  const reflect = () => {
+    const light = root.dataset.theme === "light";
+    toggle.setAttribute("aria-pressed", String(light));
+    toggle.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
+    if (meta) meta.setAttribute("content", light ? "#f5f7fa" : "#0a0e13");
+  };
+
+  reflect();
+
+  toggle.addEventListener("click", () => {
+    const next = root.dataset.theme === "light" ? "dark" : "light";
+    root.dataset.theme = next;
+    try {
+      localStorage.setItem("theme", next);
+    } catch {}
+    reflect();
+    window.dispatchEvent(new CustomEvent("themechange", { detail: next }));
   });
 })();
