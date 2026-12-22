@@ -1114,6 +1114,80 @@ a:hover {
   background: var(--accent-2);
 }
 
+/* ---------- FAQ ---------- */
+
+.faq-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.faq-layout .section-head {
+  position: sticky;
+  top: 112px;
+  margin-bottom: 0;
+}
+
+.faq-list {
+  border-top: 1px solid var(--border-soft);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  transition: color 0.2s ease;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary:hover {
+  color: var(--accent);
+}
+
+.faq-icon {
+  flex: none;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 18px;
+  line-height: 1;
+  transition: transform 0.25s ease;
+}
+
+.faq-item[open] .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  max-width: 680px;
+  padding: 0 40px 22px 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+.faq-answer a {
+  color: var(--accent);
+}
+
 /* ---------- Contact ---------- */
 
 .contact-inner {
@@ -1365,25 +1439,19 @@ a:hover {
 /* ---------- Responsive ---------- */
 
 @media (max-width: 960px) {
-  .project-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .about-grid {
+  .about-grid,
+  .faq-layout {
     grid-template-columns: 1fr;
     gap: 32px;
   }
 
-  .about-grid .section-head {
+  .about-grid .section-head,
+  .faq-layout .section-head {
     position: static;
   }
 }
 
-@media (max-width: 760px) {
-  .container {
-    width: min(100% - 36px, var(--maxw));
-  }
-
+@media (max-width: 900px) {
   .nav-toggle {
     display: flex;
   }
@@ -1418,6 +1486,12 @@ a:hover {
 
   .nav-menu .nav-cta {
     margin-left: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 36px, var(--maxw));
   }
 
   .hero {
