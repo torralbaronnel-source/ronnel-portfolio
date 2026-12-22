@@ -347,8 +347,8 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
     });
   }
 
-  // 3D tilt + spotlight on project cards
-  document.querySelectorAll(".project-card").forEach((card) => {
+  // 3D tilt + spotlight on project screenshots
+  document.querySelectorAll(".browser").forEach((card) => {
     card.addEventListener(
       "pointermove",
       (event) => {
