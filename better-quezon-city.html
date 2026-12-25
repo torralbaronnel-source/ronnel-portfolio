@@ -59,11 +59,6 @@
       "additionalName": "Quistadio",
       "familyName": "Torralba",
       "jobTitle": "Web Developer",
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Bachelor of Accountancy",
-        "credentialCategory": "degree"
-      },
       "hasOccupation": {
         "@type": "Occupation",
         "name": "Web Developer",
@@ -107,7 +102,11 @@
         "Cloudflare Workers",
         "Civic technology",
         "Open government data"
-      ]
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Global Reciprocal Colleges"
+      }
     },
     {
       "@type": "WebSite",
@@ -149,7 +148,72 @@
       "breadcrumb": {
         "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html#breadcrumb"
       },
+      "inLanguage": "en",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-26"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html#article",
+      "headline": "Better Quezon City | Ronnel Quistadio Torralba",
+      "description": "Better Quezon City is a community transparency portal for Quezon City: city services, barangays, officials, budget, statistics and news from official sources and the BetterGov.ph API.",
+      "url": "https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html",
+      "image": "https://torralbaronnel-source.github.io/ronnel-portfolio/assets/shots/bqc.jpg",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-26",
+      "author": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#person"
+      },
+      "publisher": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#person"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html#webpage"
+      },
+      "about": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html#app"
+      },
+      "isPartOf": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#website"
+      },
       "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html#faq",
+      "isPartOf": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html#webpage"
+      },
+      "about": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html#app"
+      },
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Better Quezon City?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Better Quezon City is a community transparency portal for Quezon City. It brings city services, barangays, officials, the city budget, statistics, weather, a map and local news into one site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does Better Quezon City get its data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The portal uses the public BetterGov.ph Budget API and official Quezon City sources."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Better Quezon City have a backend?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is a React 19 and Vite front end with no backend of its own; the source code is on GitHub."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -219,6 +283,7 @@
         <p class="section-kicker">case study</p>
         <h1 class="page-title">Better Quezon City</h1>
         <p class="page-sub">City services, barangays, officials and the budget in one portal.</p>
+        <p class="page-updated">Last updated: <time datetime="2026-12-26">December 26, 2026</time></p>
         <p class="page-hero-back"><a href="work.html">← All work</a></p>
       </div>
     </section>
@@ -234,7 +299,7 @@
                 <span class="browser-open" aria-hidden="true">↗</span>
               </span>
               <span class="browser-shot">
-                  <img class="shot-frame is-active" src="assets/shots/bqc.jpg" alt="Home page of the Better Quezon City transparency portal with emergency hotlines and city services" width="1425" height="900" loading="lazy" />
+                  <img class="shot-frame is-active" src="assets/shots/bqc.jpg" alt="Home page of the Better Quezon City transparency portal with emergency hotlines and city services" width="1425" height="900" fetchpriority="high" />
                   <img class="shot-frame" src="assets/shots/bqc-2.jpg" alt="" width="1425" height="900" loading="lazy" />
                   <img class="shot-frame" src="assets/shots/bqc-3.jpg" alt="" width="1425" height="900" loading="lazy" />
               </span>
@@ -245,8 +310,17 @@
         <div class="case-body">
           <p class="feature-meta"><span class="feature-num">01</span> Civic · LGU transparency</p>
           <h2>Overview</h2>
-          <p>A community transparency portal for Quezon City, modeled on the Better LGU pattern and built on official QC sources plus the BetterGov.ph Budget API.</p>
+          <p>Better Quezon City is a community transparency portal for Quezon City, modeled on the Better LGU pattern and built on official QC sources plus the BetterGov.ph Budget API.</p>
           <p>It puts emergency hotlines, city services, barangays, officials, the city budget, statistics, weather, a map and local news in one place - with no backend of its own.</p>
+          <h2>The problem</h2>
+          <p>Quezon City information is spread across many official pages and sources: hotlines, services, barangays, officials, budget, statistics and news. Residents and researchers have to jump between sites to find basic answers about their city.</p>
+          <p>Better Quezon City brings those sources together in one fast, mobile-first portal that anyone can open without an account.</p>
+          <h2>How it works</h2>
+          <ol class="step-list">
+            <li>Pull live data from the public BetterGov.ph Budget API and official Quezon City sources.</li>
+            <li>Show emergency hotlines, city services, barangays, officials, budget, statistics, weather, a map and local news in one place.</li>
+            <li>Run as a static React 19 and Vite front end with no backend of its own.</li>
+          </ol>
           <h2>What's inside</h2>
           <ul class="feature-inside">
             <li>Emergency hotline bar and service finder</li>
@@ -258,10 +332,26 @@
           <ul class="chip-list">
             <li>React 19</li><li>Vite</li><li>TypeScript</li><li>BetterGov API</li>
           </ul>
+          <h2>FAQ</h2>
+          <div class="case-faq">
+            <details class="faq-item">
+              <summary>What is Better Quezon City?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer"><p>Better Quezon City is a community transparency portal for Quezon City. It brings city services, barangays, officials, the city budget, statistics, weather, a map and local news into one site.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Where does Better Quezon City get its data?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer"><p>The portal uses the public <a href="https://budget.bettergov.ph/" target="_blank" rel="noopener noreferrer">BetterGov.ph Budget API</a> and official Quezon City sources.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Does Better Quezon City have a backend?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer"><p>No. It is a React 19 and Vite front end with no backend of its own; the <a href="https://github.com/torralbaronnel-source/betterquezoncity" target="_blank" rel="noopener noreferrer">source code is on GitHub</a>.</p></div>
+            </details>
+          </div>
           <h2>Links</h2>
           <div class="project-links">
             <a href="https://better-quezon-city.lovable.app" target="_blank" rel="noopener noreferrer">Live site</a>
             <a href="https://github.com/torralbaronnel-source/betterquezoncity" target="_blank" rel="noopener noreferrer">Source</a>
+            <a href="https://budget.bettergov.ph/" target="_blank" rel="noopener noreferrer">BetterGov.ph Budget</a>
           </div>
         </div>
       </div>
@@ -272,7 +362,7 @@
     <div class="container footer-inner">
       <div class="footer-left">
         <p>© <span id="year">2026</span> Ronnel Quistadio Torralba</p>
-        <p class="footer-note">Hand-coded: HTML, CSS and vanilla JS.</p>
+        <p class="footer-note">Hand-coded: HTML, CSS and vanilla JS. Last updated December 26, 2026.</p>
       </div>
       <nav class="footer-links" aria-label="Footer">
         <a href="about.html">About</a>
@@ -281,6 +371,7 @@
         <a href="contact.html">Contact</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
+        <a href="terms.html#corrections">Corrections</a>
         <a href="llms.txt">LLMs.txt</a>
         <a href="robots.txt">Robots</a>
         <a href="sitemap.xml">Sitemap</a>

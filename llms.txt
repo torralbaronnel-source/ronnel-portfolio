@@ -2,6 +2,8 @@
 
 > Web developer in Quezon City, Philippines, building civic-tech tools that make local government transparent and easier to use.
 
+Last updated: December 26, 2026
+
 ## Portfolio
 
 - [Ronnel Quistadio Torralba](https://torralbaronnel-source.github.io/ronnel-portfolio/): Web developer portfolio - featured projects, full app index, tech stack and contact.
@@ -31,7 +33,7 @@ TypeScript, JavaScript, React, Vite, TanStack Start, Tailwind CSS, Radix UI, Hon
 ## FAQ
 
 - What does Ronnel do? He is a web developer in Quezon City, Philippines, building civic-tech platforms, transparency portals and full-stack web apps.
-- What is his background? He holds a Bachelor of Accountancy and worked 1.5 years in customer service at Teleperformance (live chat and social media management) before moving into web development in March 2026.
+- What is his background? He studied Bachelor of Science in Accountancy at Global Reciprocal Colleges (2019-2022), completing two years of undergraduate study, and graduated from Senior High School HUMSS at Dr. Carlos S. Lanting College (2017-2019). He worked 1.5 years in customer service at Teleperformance (live chat and social media management) before moving into web development in March 2026.
 - Why civic tech? He is frustrated with corruption in the Philippines and became more proactive in civil society in November 2026, hoping that being involved will make a real difference.
 - What tech does he use? TypeScript, React, TanStack Start, Tailwind CSS, Hono, Cloudflare Workers, Turso, Drizzle ORM, Supabase, WorkOS, Zod and Sentry.
 - Is he available for work? He is open to civic-tech collaborations, open-data projects and web platform work; contact him at torralbaronnel@gmail.com or +63 976 293 1773.

@@ -59,11 +59,6 @@
       "additionalName": "Quistadio",
       "familyName": "Torralba",
       "jobTitle": "Web Developer",
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "Bachelor of Accountancy",
-        "credentialCategory": "degree"
-      },
       "hasOccupation": {
         "@type": "Occupation",
         "name": "Web Developer",
@@ -107,7 +102,11 @@
         "Cloudflare Workers",
         "Civic technology",
         "Open government data"
-      ]
+      ],
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Global Reciprocal Colleges"
+      }
     },
     {
       "@type": "WebSite",
@@ -149,7 +148,72 @@
       "breadcrumb": {
         "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html#breadcrumb"
       },
+      "inLanguage": "en",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-26"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html#article",
+      "headline": "UCC Spin & Win | Ronnel Quistadio Torralba",
+      "description": "UCC Spin & Win is a mobile-first promo microsite for UCC Coffee Philippines: spin or scratch for a guaranteed reward, one play per device, with server-side prize inventory.",
+      "url": "https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html",
+      "image": "https://torralbaronnel-source.github.io/ronnel-portfolio/assets/shots/ucc.jpg",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-26",
+      "author": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#person"
+      },
+      "publisher": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#person"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html#webpage"
+      },
+      "about": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html#app"
+      },
+      "isPartOf": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/#website"
+      },
       "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html#faq",
+      "isPartOf": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html#webpage"
+      },
+      "about": {
+        "@id": "https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html#app"
+      },
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does UCC Spin & Win require registration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Players follow UCC Coffee Philippines on social media and play from their device without creating an account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a player get another play by refreshing or switching devices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every result is decided and stored server-side and plays are device-based, so refreshing or switching devices cannot earn an extra play."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is every prize guaranteed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Spin and scratch games award a guaranteed UCC Iced Creamy reward and there are no losing slots. Prize stock is tracked from a staff dashboard."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -219,6 +283,7 @@
         <p class="section-kicker">case study</p>
         <h1 class="page-title">UCC Spin & Win</h1>
         <p class="page-sub">Spin or scratch, guaranteed prize, one play per device.</p>
+        <p class="page-updated">Last updated: <time datetime="2026-12-26">December 26, 2026</time></p>
         <p class="page-hero-back"><a href="work.html">← All work</a></p>
       </div>
     </section>
@@ -234,7 +299,7 @@
                 <span class="browser-open" aria-hidden="true">↗</span>
               </span>
               <span class="browser-shot">
-                  <img class="shot-frame is-active" src="assets/shots/ucc.jpg" alt="UCC Spin & Win landing page with the UCC Coffee Philippines logo and campaign hero" width="1425" height="900" loading="lazy" />
+                  <img class="shot-frame is-active" src="assets/shots/ucc.jpg" alt="UCC Spin & Win landing page with the UCC Coffee Philippines logo and campaign hero" width="1425" height="900" fetchpriority="high" />
                   <img class="shot-frame" src="assets/shots/ucc-2.jpg" alt="" width="1425" height="900" loading="lazy" />
                   <img class="shot-frame" src="assets/shots/ucc-3.jpg" alt="" width="1425" height="900" loading="lazy" />
               </span>
@@ -245,8 +310,18 @@
         <div class="case-body">
           <p class="feature-meta"><span class="feature-num">01</span> Campaign · Promo microsite</p>
           <h2>Overview</h2>
-          <p>A mobile-first promotional microsite for UCC Coffee Philippines. Customers follow the brand on social media, then spin or scratch to win a guaranteed UCC Iced Creamy reward - no registration, no losing slots.</p>
+          <p>UCC Spin &amp; Win is a mobile-first promotional microsite for UCC Coffee Philippines. Customers follow the brand on social media, then spin or scratch to win a guaranteed UCC Iced Creamy reward - no registration and no losing slots.</p>
           <p>Every result is decided and stored on the server, so refreshing or switching devices cannot earn an extra play. Claim references, prize inventory, probability weights and campaign settings are managed from a protected staff dashboard.</p>
+          <h2>The problem</h2>
+          <p>Browser-based promo games are easy to game: refresh the page or switch devices and a player can claim again. A guaranteed-prize campaign also needs tight control of prize stock, so the promotion does not promise rewards it cannot fulfill.</p>
+          <p>UCC Spin &amp; Win moves prize selection and play tracking to the server so every play ends in a real, countable reward.</p>
+          <h2>How it works</h2>
+          <ol class="step-list">
+            <li>Follow UCC Coffee Philippines on social media - the campaign's entry step.</li>
+            <li>Spin or scratch on a mobile-first page without creating an account; play is tied to the device.</li>
+            <li>The server picks a prize from the weighted inventory and records the play and claim reference.</li>
+            <li>Staff manage claims, probability weights, prize stock and campaign settings from a protected dashboard.</li>
+          </ol>
           <h2>What's inside</h2>
           <ul class="feature-inside">
             <li>Device-based play with no account required</li>
@@ -258,6 +333,21 @@
           <ul class="chip-list">
             <li>TanStack Start</li><li>Hono</li><li>Turso</li><li>Drizzle</li><li>WorkOS</li><li>Cloudflare</li><li>Zod</li>
           </ul>
+          <h2>FAQ</h2>
+          <div class="case-faq">
+            <details class="faq-item">
+              <summary>Does UCC Spin &amp; Win require registration?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer"><p>No. Players follow UCC Coffee Philippines on social media and play from their device without creating an account.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Can a player get another play by refreshing or switching devices?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer"><p>No. Every result is decided and stored server-side and plays are device-based, so refreshing or switching devices cannot earn an extra play.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>Is every prize guaranteed?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer"><p>Yes. Spin and scratch games award a guaranteed UCC Iced Creamy reward and there are no losing slots. Prize stock is tracked from a staff dashboard.</p></div>
+            </details>
+          </div>
           <h2>Links</h2>
           <div class="project-links">
             <a href="https://ucc-coffeerewardszone.club/" target="_blank" rel="noopener noreferrer">Live site</a>
@@ -271,7 +361,7 @@
     <div class="container footer-inner">
       <div class="footer-left">
         <p>© <span id="year">2026</span> Ronnel Quistadio Torralba</p>
-        <p class="footer-note">Hand-coded: HTML, CSS and vanilla JS.</p>
+        <p class="footer-note">Hand-coded: HTML, CSS and vanilla JS. Last updated December 26, 2026.</p>
       </div>
       <nav class="footer-links" aria-label="Footer">
         <a href="about.html">About</a>
@@ -280,6 +370,7 @@
         <a href="contact.html">Contact</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
+        <a href="terms.html#corrections">Corrections</a>
         <a href="llms.txt">LLMs.txt</a>
         <a href="robots.txt">Robots</a>
         <a href="sitemap.xml">Sitemap</a>

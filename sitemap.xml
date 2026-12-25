@@ -3,6 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,11 +17,13 @@
   </url>
   <url>
     <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/about.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/work.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -42,31 +45,37 @@
   </url>
   <url>
     <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/faq.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/contact.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/quezon-city-budget-portal.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://torralbaronnel-source.github.io/ronnel-portfolio/better-lgu-directory.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
