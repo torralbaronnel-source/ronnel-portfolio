@@ -43,6 +43,14 @@ Last updated: December 30, 2026
 - [Quezon City Budget Portal case study](https://torralbaronnel-source.github.io/ronnel-portfolio/quezon-city-budget-portal.html)
 - [Better LGU Directory case study](https://torralbaronnel-source.github.io/ronnel-portfolio/better-lgu-directory.html)
 
+## More apps and tools
+
+- [NextLevelPanel.Site](https://nextlevelpanel.site/): live global SMM panel for Instagram, TikTok, Facebook and YouTube growth — live rates, public-link ordering, refill requests, reseller API and a serverless Cloudflare backend.
+- HyperFrames Videos: local video studio producing 60-second product ads (NextLevelPanel ad in 16:9 and 9:16), vertical cuts and short anime scenes from HTML-rendered motion graphics, AI-generated stills and reusable lettering blocks.
+- YouTube / Facebook Viewer: Rust desktop app for controlled video playback runs across separate browser windows and profiles, with real play-time checks, a live status panel and a before/after view-count check.
+- Facebook Sharer: Rust desktop and command-line tool for multi-account Facebook link sharing with saved tokens, paced retries, live results and Only-me privacy by default.
+- The full app index on the Work page also lists Na-Audit, Christian Church Operation System, Play Ups Music, Surge Volunteer Connect, Politicare News, UCC API, Utol-Joe, NextLevel Boost PH, NextLevelPAMS, Boost Order Hub, NLBPH Automation AI and ReelStoryAI.
+
 ## Background
 
 - Education: Bachelor of Science in Accountancy (undergraduate, completed 2nd year), Global Reciprocal Colleges, 2019-2022. Senior High School HUMSS, Dr. Carlos S. Lanting College, 2017-2019.
@@ -52,7 +60,7 @@ Last updated: December 30, 2026
 
 ## Toolkit (secondary; clients never need to choose a stack)
 
-TypeScript, JavaScript, React, Vite, TanStack Start, Tailwind CSS, Radix UI, Hono, Cloudflare Workers, Turso, Drizzle ORM, Supabase, WorkOS, Zod, Sentry, Vitest.
+TypeScript, JavaScript, Rust, React, Vite, TanStack Start, Tailwind CSS, Radix UI, Hono, Cloudflare Workers, Turso, Drizzle ORM, Supabase, WorkOS, Zod, Sentry, Vitest, HyperFrames.
 
 ## Contact
 
