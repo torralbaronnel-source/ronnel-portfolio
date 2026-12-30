@@ -24,13 +24,14 @@ Last updated: December 30, 2026
 ## Portfolio
 
 - [Home](https://torralbaronnel-source.github.io/ronnel-portfolio/): Outcome-first overview, services, recent outcomes, process and traits.
-- [Work](https://torralbaronnel-source.github.io/ronnel-portfolio/work.html): Four featured case studies and the full app index.
+- [Work](https://torralbaronnel-source.github.io/ronnel-portfolio/work.html): Five featured case studies, a video and motion showcase, and the full app index.
 - [About](https://torralbaronnel-source.github.io/ronnel-portfolio/about.html): Background, education, how I work, current work and the toolkit.
 - [FAQ](https://torralbaronnel-source.github.io/ronnel-portfolio/faq.html): Services, process, cost, timeline, background and project questions.
 - [Contact](https://torralbaronnel-source.github.io/ronnel-portfolio/contact.html): Email, mobile, GitHub, Facebook and what happens next.
 
 ## Featured projects (problem -> solution -> outcome)
 
+- [NextLevelPanel.Site](https://torralbaronnel-source.github.io/ronnel-portfolio/nextlevelpanel.html): Social growth orders mean chat threads, spreadsheets and rates that drift -> a live global SMM panel with rates per 1,000, public-link ordering, refill guarantees, wallet top-ups and a PerfectPanel-compatible reseller API -> one serverless platform for creators, brands, agencies and resellers, with no passwords shared and no VPS to manage. Live: https://nextlevelpanel.site/
 - [UCC Spin & Win](https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html): Promo games get gamed and promised prizes can run out -> a mobile-first spin-and-scratch site where the server decides every prize -> one play per device, a real UCC Iced Creamy reward every time, and prize stock staff can control. Live: https://ucc-coffeerewardszone.club/
 - [Better Quezon City](https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html): City information is spread across many official pages -> one portal for services, barangays, officials, budget, statistics and news built on official QC sources and the BetterGov.ph Budget API -> residents and researchers get answers in one place, with no account and no backend to maintain. Live: https://better-quezon-city.lovable.app
 - [Quezon City Budget Portal](https://torralbaronnel-source.github.io/ronnel-portfolio/quezon-city-budget-portal.html): Budget documents are long and comparing versions page by page is slow -> FY 2027 projects side by side for the National Expenditure Program and House Bill 10858, with enacted budgets from 2020 to 2026 -> any resident can trace each peso back to the page it came from. Live: https://budget.betterquezoncity.org/
@@ -38,6 +39,7 @@ Last updated: December 30, 2026
 
 ## Case studies
 
+- [NextLevelPanel.Site case study](https://torralbaronnel-source.github.io/ronnel-portfolio/nextlevelpanel.html)
 - [UCC Spin & Win case study](https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html)
 - [Better Quezon City case study](https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html)
 - [Quezon City Budget Portal case study](https://torralbaronnel-source.github.io/ronnel-portfolio/quezon-city-budget-portal.html)
@@ -45,8 +47,7 @@ Last updated: December 30, 2026
 
 ## More apps and tools
 
-- [NextLevelPanel.Site](https://nextlevelpanel.site/): live global SMM panel for Instagram, TikTok, Facebook and YouTube growth — live rates, public-link ordering, refill requests, reseller API and a serverless Cloudflare backend.
-- HyperFrames Videos: local video studio producing 60-second product ads (NextLevelPanel ad in 16:9 and 9:16), vertical cuts and short anime scenes from HTML-rendered motion graphics, AI-generated stills and reusable lettering blocks.
+- HyperFrames Videos: local video studio producing 60-second product ads (NextLevelPanel ad in 16:9 and 9:16, embedded on nextlevelpanel.site), vertical cuts and short anime scenes from HTML-rendered motion graphics, AI-generated stills and reusable lettering blocks.
 - YouTube / Facebook Viewer: Rust desktop app for controlled video playback runs across separate browser windows and profiles, with real play-time checks, a live status panel and a before/after view-count check.
 - Facebook Sharer: Rust desktop and command-line tool for multi-account Facebook link sharing with saved tokens, paced retries, live results and Only-me privacy by default.
 - The full app index on the Work page also lists Na-Audit, Christian Church Operation System, Play Ups Music, Surge Volunteer Connect, Politicare News, UCC API, Utol-Joe, NextLevel Boost PH, NextLevelPAMS, Boost Order Hub, NLBPH Automation AI and ReelStoryAI.

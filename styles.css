@@ -814,6 +814,125 @@ h4 {
   transform: translateX(3px);
 }
 
+/* ---------- Video & motion showcase ---------- */
+
+.studio-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 46px;
+  align-items: center;
+  padding: 32px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.studio-reel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.52fr);
+  grid-template-rows: auto auto;
+  gap: 14px;
+  min-width: 0;
+}
+
+.studio-shot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+}
+
+.studio-shot--wide {
+  grid-column: 1;
+}
+
+.studio-shot--tall {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.studio-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  background: var(--surface-2);
+}
+
+.studio-shot--tall img {
+  flex: 1 1 0;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: auto;
+}
+
+.studio-shot figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--muted-2);
+  font-size: 0.74rem;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.studio-shot figcaption span:last-child {
+  flex: none;
+  color: var(--accent);
+}
+
+.studio-body .feature-meta {
+  margin-bottom: 10px;
+}
+
+.studio-body h3 {
+  margin: 0 0 14px;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.6vw, 2.15rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+
+.studio-text {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.68;
+}
+
+.studio-points {
+  display: grid;
+  gap: 9px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.studio-points li {
+  position: relative;
+  padding-left: 20px;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.studio-points li::before {
+  content: "";
+  position: absolute;
+  top: 0.55em;
+  left: 2px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
 /* ---------- Process & traits ---------- */
 
 .split {
@@ -1643,8 +1762,8 @@ h4 {
 }
 
 .app-logo img {
-  max-width: 100%;
-  max-height: 100%;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
 }
 
@@ -2484,6 +2603,16 @@ h4 {
     gap: 24px;
     padding: 30px 28px;
   }
+
+  .studio-card {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 26px;
+  }
+
+  .studio-reel {
+    max-width: 600px;
+  }
 }
 
 @media (max-width: 700px) {
@@ -2637,6 +2766,23 @@ h4 {
 
   .project-links {
     gap: 8px 18px;
+  }
+
+  .studio-card {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .studio-reel {
+    gap: 10px;
+  }
+
+  .studio-shot {
+    gap: 5px;
+  }
+
+  .studio-shot figcaption {
+    font-size: 0.66rem;
   }
 }
 

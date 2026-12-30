@@ -14,10 +14,10 @@ Portfolio of Ronnel Quistadio Torralba, a web developer in Quezon City, Philippi
 ## What's inside
 
 - Home: outcome-first hero with a project proof card, six services, four featured outcomes, process and working traits
-- Work: four featured case studies with live screenshot slideshows, plus the full app index grouped by audience
+- Work: five featured case studies with live screenshot slideshows, a video and motion showcase, plus the full app index grouped by audience
 - Case studies: at-a-glance problem/solution/outcome, the problem, what was built, how it works, the outcome, FAQs, tools and sources
 - About: background, education facts, working traits, current work, toolkit and recent updates
-- FAQ: category filters over 17 client questions
+- FAQ: category filters over 19 client questions
 - Contact: a four-line brief checklist, direct channels and what happens next
 - Light-only theme; no dark mode, WebGL shaders, custom cursor or storage
 
@@ -34,6 +34,7 @@ work.html         Featured case studies and app index
 faq.html          FAQ with category filters
 contact.html      Contact channels and next steps
 ucc-spin-and-win.html            Case study: UCC Spin & Win
+nextlevelpanel.html              Case study: NextLevelPanel.Site
 better-quezon-city.html          Case study: Better Quezon City
 quezon-city-budget-portal.html   Case study: Quezon City Budget Portal
 better-lgu-directory.html        Case study: Better LGU Directory
