@@ -5,113 +5,103 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>404 - Page not found | Ronnel Quistadio Torralba</title>
   <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#f4f6f1" />
   <link rel="icon" href="/ronnel-portfolio/assets/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/ronnel-portfolio/assets/apple-touch-icon.png" />
   <style>
-    :root { color-scheme: dark; }
+    :root { color-scheme: light; }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       min-height: 100vh;
       display: grid;
       place-items: center;
-      padding: 24px;
-      background: #0a0e13;
-      color: #e8eef4;
-      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      padding: 32px 24px;
+      background:
+        radial-gradient(circle at 85% 10%, rgba(11, 90, 70, 0.09), transparent 46%),
+        #f4f6f1;
+      color: #16201b;
+      font-family: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
       line-height: 1.6;
     }
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      background:
-        radial-gradient(circle at 30% 20%, rgba(94, 234, 212, 0.12), transparent 45%),
-        radial-gradient(circle at 75% 75%, rgba(96, 165, 250, 0.12), transparent 45%);
-      pointer-events: none;
-    }
-    .wrap { position: relative; max-width: 560px; text-align: center; }
+    main { width: min(100%, 620px); text-align: center; }
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      margin-bottom: 44px;
-      color: #e8eef4;
-      font-size: 15px;
+      gap: 12px;
+      margin-bottom: 48px;
+      color: #16201b;
+      font-family: "Newsreader", "Iowan Old Style", Palatino, Georgia, serif;
+      font-size: 20px;
       font-weight: 600;
       text-decoration: none;
     }
-    .mark {
+    .brand-mark {
       display: grid;
       place-items: center;
-      height: 32px;
+      min-width: 38px;
+      height: 38px;
       padding: 0 9px;
-      border-radius: 9px;
-      background: linear-gradient(135deg, #5eead4, #60a5fa);
-      color: #04211c;
+      border-radius: 10px;
+      background: #0b5a46;
+      color: #ffffff;
+      font-family: "Instrument Sans", "Segoe UI", sans-serif;
       font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
+      font-weight: 600;
+      letter-spacing: 0.06em;
     }
     .code {
       margin: 0;
-      font-family: Consolas, "Cascadia Code", monospace;
-      font-size: clamp(72px, 18vw, 128px);
-      font-weight: 700;
-      line-height: 1;
-      letter-spacing: -0.04em;
-      background: linear-gradient(100deg, #5eead4, #60a5fa);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      color: #0b5a46;
+      font-family: "Newsreader", Georgia, serif;
+      font-size: clamp(5rem, 18vw, 9rem);
+      font-style: italic;
+      font-weight: 400;
+      line-height: 0.9;
     }
-    h1 { margin: 12px 0; font-size: clamp(1.6rem, 4vw, 2.2rem); letter-spacing: -0.03em; }
-    p { margin: 0 0 28px; color: #93a3b3; }
-    .term {
-      margin: 0 0 28px;
-      padding: 12px 16px;
-      border: 1px solid #223040;
+    h1 {
+      margin: 24px 0 10px;
+      font-family: "Newsreader", Georgia, serif;
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-weight: 500;
+      letter-spacing: -0.012em;
+      line-height: 1.15;
+    }
+    p { margin: 0 auto 30px; max-width: 44ch; color: #58655d; font-size: 1.02rem; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border: 1px solid transparent;
       border-radius: 10px;
-      background: #0f151c;
-      color: #93a3b3;
-      font-family: Consolas, "Cascadia Code", monospace;
-      font-size: 13px;
-      text-align: left;
-    }
-    .term .prompt { color: #5eead4; }
-    .caret {
-      display: inline-block;
-      width: 7px;
-      height: 14px;
-      margin-left: 4px;
-      vertical-align: -2px;
-      background: #5eead4;
-      animation: blink 1.1s steps(1) infinite;
-    }
-    @keyframes blink { 50% { opacity: 0; } }
-    .btn {
-      display: inline-block;
-      padding: 12px 20px;
-      border-radius: 10px;
-      background: #5eead4;
-      color: #04211c;
+      font-size: 15.5px;
       font-weight: 600;
       text-decoration: none;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
     }
-    .btn:hover { background: #8df3e2; }
-    @media (prefers-reduced-motion: reduce) {
-      .caret { animation: none; }
-    }
+    a.btn-primary { background: #0b5a46; color: #ffffff; }
+    a.btn-primary:hover { background: #083f32; }
+    a.btn-ghost { border-color: #d8dfd6; color: #16201b; }
+    a.btn-ghost:hover { border-color: #0b5a46; color: #0b5a46; background: #ffffff; }
+    :focus-visible { outline: 2px solid #0b5a46; outline-offset: 3px; border-radius: 4px; }
+    @media (prefers-reduced-motion: reduce) { a.btn { transition: none; } }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <a class="brand" href="/ronnel-portfolio/"><span class="mark">RQT</span> Ronnel Quistadio Torralba</a>
+  <main>
+    <a class="brand" href="/ronnel-portfolio/">
+      <span class="brand-mark" aria-hidden="true">RQT</span>
+      <span>Ronnel Quistadio Torralba</span>
+    </a>
     <p class="code" aria-hidden="true">404</p>
-    <h1>Page not found</h1>
-    <p>The page you're looking for doesn't exist or was moved.</p>
-    <pre class="term"><span class="prompt">$</span> cd /ronnel-portfolio/<span class="caret"></span></pre>
-    <a class="btn" href="/ronnel-portfolio/">Back to portfolio →</a>
+    <h1>This page isn't here.</h1>
+    <p>The address may have changed, or the page was never published. The work, the outcomes and the contact details are all one click away.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/ronnel-portfolio/">Back to the portfolio</a>
+      <a class="btn btn-ghost" href="/ronnel-portfolio/work.html">See the work</a>
+    </div>
   </main>
 </body>
 </html>

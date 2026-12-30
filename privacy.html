@@ -6,34 +6,27 @@
   <title>Privacy policy | Ronnel Quistadio Torralba</title>
   <meta name="description" content="Privacy policy for the portfolio of Ronnel Quistadio Torralba." />
   <meta name="robots" content="noindex, follow" />
-  <meta name="theme-color" content="#0a0e13" />
+  <meta name="theme-color" content="#f4f6f1" />
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <script>
-    document.documentElement.classList.add("js");
-    try {
-      const stored = localStorage.getItem("theme");
-      const theme = stored || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
-      document.documentElement.dataset.theme = theme;
-    } catch {
-      document.documentElement.dataset.theme = "dark";
-    }
-  </script>
 </head>
 <body>
   <header class="legal-header container">
     <a class="brand" href="index.html">
       <span class="brand-mark" aria-hidden="true">RQT</span>
-      <span class="brand-text">Ronnel Torralba</span>
+      <span class="brand-text">Ronnel <span class="brand-mid">Quistadio </span>Torralba</span>
     </a>
     <a class="legal-back" href="index.html">← Back to portfolio</a>
   </header>
 
   <main class="container legal-main">
-    <p class="section-kicker">// legal</p>
+    <p class="legal-kicker">Legal</p>
     <h1>Privacy policy</h1>
-    <p class="legal-updated">Last updated: December 23, 2026</p>
+    <p class="legal-updated">Last updated: <time datetime="2026-12-30">December 30, 2026</time></p>
 
     <p>
       This portfolio is a static site at
@@ -43,13 +36,18 @@
 
     <h2>What this site collects</h2>
     <p>
-      Nothing is sent to a server from this site. There are no accounts, forms,
-      cookies, analytics, advertising or tracking scripts.
+      Nothing you enter is sent anywhere: there are no accounts, forms, cookies,
+      analytics, advertising or tracking scripts.
     </p>
     <p>
-      The only thing stored is your theme preference (light or dark), kept in your
-      browser's <code>localStorage</code>. It never leaves your device, and clearing
-      your browser data removes it.
+      Nothing is stored in your browser either: no cookies and no
+      <code>localStorage</code>. There is no theme switcher or other setting to save.
+    </p>
+    <p>
+      The typefaces are loaded from Google Fonts, so your browser requests the font
+      files from Google's servers. Google receives standard request data such as your
+      IP address for that, under
+      <a href="https://policies.google.com/privacy">Google's privacy policy</a>.
     </p>
 
     <h2>Hosting</h2>
@@ -87,7 +85,7 @@
   <footer class="legal-footer">
     <div class="container">
       <span>© 2026 Ronnel Quistadio Torralba</span>
-      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+      <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Contact</a></span>
     </div>
   </footer>
 </body>

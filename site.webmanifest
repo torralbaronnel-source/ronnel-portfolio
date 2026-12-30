@@ -1,12 +1,12 @@
 {
   "name": "Ronnel Quistadio Torralba",
   "short_name": "RQT",
-  "description": "Web developer portfolio of Ronnel Quistadio Torralba, building civic-tech tools for transparent local government.",
+  "description": "Websites, portals and web tools that solve the real problem. Portfolio of Ronnel Quistadio Torralba, web developer in Quezon City.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0a0e13",
-  "theme_color": "#0a0e13",
+  "background_color": "#f4f6f1",
+  "theme_color": "#0b5a46",
   "icons": [
     {
       "src": "assets/icon-192.png",

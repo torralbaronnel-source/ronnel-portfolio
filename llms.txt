@@ -1,48 +1,63 @@
 # Ronnel Quistadio Torralba
 
-> Web developer in Quezon City, Philippines, building civic-tech tools that make local government transparent and easier to use.
+> Web developer in Quezon City, Philippines. I turn slow processes, unclear messages and messy data into websites, portals and web tools — and measure the work by the outcome, not the tech stack.
 
-Last updated: December 26, 2026
+Last updated: December 30, 2026
+
+## What I help with (problem -> outcome)
+
+- Websites that explain what you do: fast, clear pages that answer customer questions and make the next step obvious.
+- Portals and dashboards from data: scattered files or public data turned into one place people can search, read and trust.
+- Tools that replace manual work: spreadsheets, chat threads and paper approvals turned into one simple internal system.
+- Campaign and promo sites that hold up: mobile-first registration, promo and lead sites that stay fair, fast and under control.
+- Rescues, rebuilds and migrations: cleaning up, rebuilding or moving an existing site properly.
+- First working versions of new ideas: MVPs, prototypes and proofs of concept.
+
+## How I work
+
+- Problem, solution, outcome: every project starts with what is wrong and ends with a result you can see and check.
+- Written scope before work starts: what I would build, what it costs and how long it takes.
+- Plain-language updates and checkpoints you can see; early warning if anything threatens the timeline.
+- Calm under pressure, strict about details, full of ideas, creative with a reason, technical without the jargon.
+- You do not need to know the tech stack; I choose the tools and explain the decisions that affect you in plain language.
 
 ## Portfolio
 
-- [Ronnel Quistadio Torralba](https://torralbaronnel-source.github.io/ronnel-portfolio/): Web developer portfolio - featured projects, full app index, tech stack and contact.
-- [About](https://torralbaronnel-source.github.io/ronnel-portfolio/about.html): Background, education, motivation and tech stack.
-- [Work](https://torralbaronnel-source.github.io/ronnel-portfolio/work.html): Featured project case studies and the full app index.
-- [FAQ](https://torralbaronnel-source.github.io/ronnel-portfolio/faq.html): Background, stack, availability and project questions.
-- [Contact](https://torralbaronnel-source.github.io/ronnel-portfolio/contact.html): Email, mobile, GitHub and Facebook.
+- [Home](https://torralbaronnel-source.github.io/ronnel-portfolio/): Outcome-first overview, services, recent outcomes, process and traits.
+- [Work](https://torralbaronnel-source.github.io/ronnel-portfolio/work.html): Four featured case studies and the full app index.
+- [About](https://torralbaronnel-source.github.io/ronnel-portfolio/about.html): Background, education, how I work, current work and the toolkit.
+- [FAQ](https://torralbaronnel-source.github.io/ronnel-portfolio/faq.html): Services, process, cost, timeline, background and project questions.
+- [Contact](https://torralbaronnel-source.github.io/ronnel-portfolio/contact.html): Email, mobile, GitHub, Facebook and what happens next.
+
+## Featured projects (problem -> solution -> outcome)
+
+- [UCC Spin & Win](https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html): Promo games get gamed and promised prizes can run out -> a mobile-first spin-and-scratch site where the server decides every prize -> one play per device, a real UCC Iced Creamy reward every time, and prize stock staff can control. Live: https://ucc-coffeerewardszone.club/
+- [Better Quezon City](https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html): City information is spread across many official pages -> one portal for services, barangays, officials, budget, statistics and news built on official QC sources and the BetterGov.ph Budget API -> residents and researchers get answers in one place, with no account and no backend to maintain. Live: https://better-quezon-city.lovable.app
+- [Quezon City Budget Portal](https://torralbaronnel-source.github.io/ronnel-portfolio/quezon-city-budget-portal.html): Budget documents are long and comparing versions page by page is slow -> FY 2027 projects side by side for the National Expenditure Program and House Bill 10858, with enacted budgets from 2020 to 2026 -> any resident can trace each peso back to the page it came from. Live: https://budget.betterquezoncity.org/
+- [Better LGU Directory](https://torralbaronnel-source.github.io/ronnel-portfolio/better-lgu-directory.html): Every LGU portal lives on a different domain -> one community-maintained index of portals, source repositories, social pages and maintenance status -> contributors find a portal to help with, or a working template to start from. Live: http://lgu.bettergov.ph/
 
 ## Case studies
 
-- [UCC Spin & Win](https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html)
-- [Better Quezon City](https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html)
-- [Quezon City Budget Portal](https://torralbaronnel-source.github.io/ronnel-portfolio/quezon-city-budget-portal.html)
-- [Better LGU Directory](https://torralbaronnel-source.github.io/ronnel-portfolio/better-lgu-directory.html)
+- [UCC Spin & Win case study](https://torralbaronnel-source.github.io/ronnel-portfolio/ucc-spin-and-win.html)
+- [Better Quezon City case study](https://torralbaronnel-source.github.io/ronnel-portfolio/better-quezon-city.html)
+- [Quezon City Budget Portal case study](https://torralbaronnel-source.github.io/ronnel-portfolio/quezon-city-budget-portal.html)
+- [Better LGU Directory case study](https://torralbaronnel-source.github.io/ronnel-portfolio/better-lgu-directory.html)
 
-## Featured projects
+## Background
 
-- [UCC Spin & Win](https://ucc-coffeerewardszone.club/): Mobile-first promo microsite for UCC Coffee Philippines with spin and scratch games, guaranteed rewards, server-side prize inventory, and a staff dashboard.
-- [Better Quezon City](https://better-quezon-city.lovable.app/): Community transparency portal for Quezon City - city services, barangays, officials, budget, statistics and news from official sources and the BetterGov.ph Budget API.
-- [Quezon City Budget Portal](https://budget.betterquezoncity.org/): FY 2027 budget transparency - NEP vs. House Bill 10858 project comparison, source pages for each figure, and enacted budgets from 2020-2026.
-- [Better LGU Directory](https://lgu.bettergov.ph/): Community-maintained directory of digital transparency portals across Philippine local government units.
+- Education: Bachelor of Science in Accountancy (undergraduate, completed 2nd year), Global Reciprocal Colleges, 2019-2022. Senior High School HUMSS, Dr. Carlos S. Lanting College, 2017-2019.
+- Before web development: a year and a half in customer service at Teleperformance, specializing in live chat and social media management.
+- Web development since March 2026. Works with NextLevel Boost PH and in the BetterGov.ph open-source ecosystem.
+- Why civic tech: frustrated with corruption in the Philippines; became more proactive in civil society in November 2026, contributing through civic technology and open data.
 
-## Stack
+## Toolkit (secondary; clients never need to choose a stack)
 
 TypeScript, JavaScript, React, Vite, TanStack Start, Tailwind CSS, Radix UI, Hono, Cloudflare Workers, Turso, Drizzle ORM, Supabase, WorkOS, Zod, Sentry, Vitest.
 
-## FAQ
-
-- What does Ronnel do? He is a web developer in Quezon City, Philippines, building civic-tech platforms, transparency portals and full-stack web apps.
-- What is his background? He studied Bachelor of Science in Accountancy at Global Reciprocal Colleges (2019-2022), completing two years of undergraduate study, and graduated from Senior High School HUMSS at Dr. Carlos S. Lanting College (2017-2019). He worked 1.5 years in customer service at Teleperformance (live chat and social media management) before moving into web development in March 2026.
-- Why civic tech? He is frustrated with corruption in the Philippines and became more proactive in civil society in November 2026, hoping that being involved will make a real difference.
-- What tech does he use? TypeScript, React, TanStack Start, Tailwind CSS, Hono, Cloudflare Workers, Turso, Drizzle ORM, Supabase, WorkOS, Zod and Sentry.
-- Is he available for work? He is open to civic-tech collaborations, open-data projects and web platform work; contact him at torralbaronnel@gmail.com or +63 976 293 1773.
-- Where is he based? Quezon City, Philippines (UTC+8), and open to remote collaboration.
-
 ## Contact
 
-- GitHub: [torralbaronnel-source](https://github.com/torralbaronnel-source)
-- Facebook: [ronnelqt](https://www.facebook.com/ronnelqt)
 - Email: torralbaronnel@gmail.com
 - Mobile: +63 976 293 1773
-- Location: Quezon City, Philippines
+- Location: Quezon City, Metro Manila, Philippines (UTC+8); available for remote work
+- GitHub: https://github.com/torralbaronnel-source
+- Facebook: https://www.facebook.com/ronnelqt
